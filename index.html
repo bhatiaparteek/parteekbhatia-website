@@ -652,8 +652,46 @@ var SONGS = [
   "year": "2026",
   "title": "Jaane Woh Waqt Kaisa Hoga",
   "note": "A reflective Hindi song. Lyrics, composition & programming: Parteek Bhatia. The vocal is AI-generated — Parteek Bhatia is the songwriter, not the vocalist.",
-  "href": "https://music.apple.com/us/album/jaane-woh-waqt-kaisa-hoga-single/6830064108",
-  "linkText": "Listen on Apple Music"
+  "href": "https://www.youtube.com/watch?v=QzATa0Glq9s",
+  "linkText": "Watch on YouTube",
+  "href2": "https://music.apple.com/us/album/jaane-woh-waqt-kaisa-hoga-single/6830064108",
+  "linkText2": "Listen on Apple Music"
+ },
+ {
+  "kind": "Song",
+  "lang": "Hindi",
+  "year": "",
+  "title": "Har Rishte Ka Ho Naam Koi, Zaroori To Nahin",
+  "note": "A Hindi song about relationships and bonds that need no name. Lyrics, composition & programming: Parteek Bhatia (songwriter, not the vocalist).",
+  "href": "https://www.youtube.com/watch?v=jqXQRiLg63s",
+  "linkText": "Watch on YouTube"
+ },
+ {
+  "kind": "Song",
+  "lang": "Hindi",
+  "year": "",
+  "title": "Aa Phir Shuru Se Shuru Karte Hain – A Fresh Beginning",
+  "note": "A Hindi song about starting again, from the heart. Lyrics, composition & programming: Parteek Bhatia (songwriter, not the vocalist).",
+  "href": "https://www.youtube.com/watch?v=64fV0KOr1Bk",
+  "linkText": "Watch on YouTube"
+ },
+ {
+  "kind": "Song",
+  "lang": "Hindi",
+  "year": "",
+  "title": "Aage Badhne Ke Liye — A New Beginning",
+  "note": "A soulful, inspirational Hindi song about moving forward. Lyrics, composition & programming: Parteek Bhatia (songwriter, not the vocalist).",
+  "href": "https://www.youtube.com/watch?v=x0hw0WmD_yU",
+  "linkText": "Watch on YouTube"
+ },
+ {
+  "kind": "Song",
+  "lang": "Hindi",
+  "year": "",
+  "title": "Boond Mili Saagar Mein",
+  "note": "A Hindi devotional and memorial tribute song. Lyrics, composition & programming: Parteek Bhatia (songwriter, not the vocalist).",
+  "href": "https://www.youtube.com/watch?v=ZrN4eqTfuPc",
+  "linkText": "Watch on YouTube"
  },
  {
   "kind": "Poem",
@@ -761,15 +799,6 @@ var SONGS = [
   "title": "ਸਾਹ — New Poem",
   "note": "From Parteek Bhatia’s Poems & Songs playlist on YouTube.",
   "href": "https://www.youtube.com/watch?v=D-7kWuYxu38",
-  "linkText": "Watch on YouTube"
- },
- {
-  "kind": "Song",
-  "lang": "Language not recorded",
-  "year": "2020",
-  "title": "Song sung by Sanmeet",
-  "note": "Vocals: Sanmeet — she is the singer on this recording, not Parteek Bhatia. Descriptive video title; the song’s own title and songwriting credit are not stated on the original video, so none is claimed here. From the Poems & Songs playlist on Parteek Bhatia’s YouTube channel.",
-  "href": "https://www.youtube.com/watch?v=Y7f0WtUjGMk",
   "linkText": "Watch on YouTube"
  },
  {
@@ -1169,14 +1198,14 @@ courses:function(){var udemy=COURSES.filter(function(c){return c.platform.indexO
  '<li><a href="#/news">Latest news</a> — premieres, registrations and new releases</li></ul>'+
  '<p style="margin-top:14px"><a class="btn btn-gold" href="https://learnandfeellabs.com" target="_blank" rel="noopener">Go to Learn and Feel Labs ↗</a></p></div></div></div>'},
 
-songs:function(){setMeta('Poems & Songs — Parteek Bhatia','Hindi and Punjabi songs written and composed by Parteek Bhatia (songwriter, not vocalist) — Lo Ji Thand Gayi Je Aa, AI Kha Gayi Meri Naukri, Jaane Woh Waqt Kaisa Hoga (AI-generated vocal) — plus his poems playlist.','songs');
+songs:function(){setMeta('Poems & Songs — Parteek Bhatia','Hindi and Punjabi songs written and composed by Parteek Bhatia (songwriter, not vocalist) — Lo Ji Thand Gayi Je Aa, AI Kha Gayi Meri Naukri, Jaane Woh Waqt Kaisa Hoga, Har Rishte Ka Ho Naam Koi, Aa Phir Shuru Se, Aage Badhne Ke Liye and Boond Mili Saagar Mein — plus his poems playlist.','songs');
  var songList=SONGS.filter(function(x){return x.kind==='Song'}),poemList=SONGS.filter(function(x){return x.kind==='Poem'});
- function card(x){var lc=x.lang==='Hindi'?' lang="hi"':(x.lang==='Punjabi'?' lang="pa"':'');return '<article class="card"><span class="tag">'+esc(x.kind)+' · '+esc(x.lang)+' · '+esc(x.year)+'</span><h3'+lc+'>'+esc(x.title)+'</h3><p>'+esc(x.note)+'</p>'+
-   '<a class="more" href="'+esc(x.href)+'" target="_blank" rel="noopener">'+esc(x.linkText)+' →</a></article>'}
+ function card(x){var lc=x.lang==='Hindi'?' lang="hi"':(x.lang==='Punjabi'?' lang="pa"':'');return '<article class="card"><span class="tag">'+esc(x.kind)+' · '+esc(x.lang)+(x.year?' · '+esc(x.year):'')+'</span><h3'+lc+'>'+esc(x.title)+'</h3><p>'+esc(x.note)+'</p>'+
+   '<a class="more" href="'+esc(x.href)+'" target="_blank" rel="noopener">'+esc(x.linkText)+' →</a>'+(x.href2?'<br><a class="more" href="'+esc(x.href2)+'" target="_blank" rel="noopener">'+esc(x.linkText2)+' →</a>':'')+'</article>'}
  return '<div class="wrap">'+head('Poems & Songs','Poems &amp; songs','A small, secondary corner of this site: '+songList.length+' songs and '+poemList.length+' poems in Hindi and Punjabi. For his own songs Parteek Bhatia is the songwriter — lyrics, composition and programming — not the vocalist; individual credits are on each card.')+
  '<section class="block"><div class="sec-head"><h2>Songs ('+songList.length+')</h2></div><div class="cards">'+songList.map(card).join('')+'</div></section>'+
  '<section class="block"><div class="sec-head"><h2>Poems ('+poemList.length+')</h2></div><div class="cards">'+poemList.map(card).join('')+'</div></section>'+
- '<p class="note">Poems are the complete catalogue from the previous site’s Poems &amp; Songs playlist (duplicate playlist entry removed); each opens its video on YouTube in a new tab. Titles are the YouTube video titles (checked December 2026) — a few are descriptive rather than the poem’s own title, and are marked as such. Language is shown only where the video title or script makes it clear; otherwise it is marked “not recorded”. “Jaane Woh Waqt Kaisa Hoga” uses an AI-generated vocal.</p></div>'},
+ '</div>'},
 
 news:function(){setMeta('News — Prof. Parteek Bhatia','Latest books, papers, courses, premieres and songs from Prof. Parteek Bhatia and Learn and Feel Labs.','news');
  return '<div class="wrap">'+head('News / Latest','What is new','Every new paper, book, course and song lands here first.')+
