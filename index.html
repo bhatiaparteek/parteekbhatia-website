@@ -1052,7 +1052,7 @@ function newsHTML(list){return list.map(function(n){
 function bookCard(b){return '<article class="card book-card"><img class="cover" src="'+b.cover+'" alt="Official cover of '+esc(b.title)+'">'+
  '<span class="tag">'+esc((b.publisher||b.format||'').split('(')[0])+'</span><h3>'+esc(b.title)+'</h3><p>'+esc(b.blurb)+'</p>'+
  '<a class="more" href="#/books/'+b.slug+'">About this book →</a></article>'}
-function head(eyebrow,title,lede){return '<div class="page-banner"><p class="eyebrow">'+eyebrow+'</p><h1 tabindex="-1">'+title+'</h1><p class="lede">'+lede+'</p></div>'}
+function head(eyebrow,title,lede){return '<div class="page-banner"><p class="eyebrow">'+eyebrow+'</p><h1 tabindex="-1">'+title+'</h1>'+(lede?'<p class="lede">'+lede+'</p>':'')+'</div>'}
 function lflSection(){return '<div class="outreach"><h2>Outreach — Learn and Feel Labs</h2>'+
  '<p>Alongside his university work, Prof. Bhatia runs Learn and Feel Labs, a free teaching channel ('+STATS.youtubeSubscribers.value+' subscribers, '+STATS.youtubeSubscribers.source+') with lessons in machine learning, databases and cybersecurity for students and families. <a href="#/learn-and-feel-labs">About the Learn and Feel Labs initiative</a> · <a href="https://learnandfeellabs.com" target="_blank" rel="noopener">Learn and Feel Labs website — learnandfeellabs.com</a> · <a href="https://www.youtube.com/@parteekbhatia" target="_blank" rel="noopener">YouTube channel</a> · <a href="#/courses">Free series &amp; courses</a> · <a href="https://whatsapp.com/channel/0029VbDxkHm1dAwD9RKAPF1n" target="_blank" rel="noopener">WhatsApp Channel</a></p></div>'}
 
@@ -1253,10 +1253,9 @@ publications:function(){setMeta('Publications — Prof. Parteek Bhatia','Publica
  var years=[];PUBLICATIONS.forEach(function(p){if(p.year&&years.indexOf(p.year)<0)years.push(p.year)});
  years.sort(function(a,b){return b-a});
  var counts={};PUBLICATIONS.forEach(function(p){counts[p.type]=(counts[p.type]||0)+1});
- return '<div class="wrap">'+head('Publications','Publications','100+ peer-reviewed publications, including <b>43 SCI journal papers</b> (Science Citation Indexed journals); 4,140 citations, h-index 30, i10-index 63 — Google Scholar. Every journal and conference paper on his <a href=\"https://scholar.google.com/citations?user=w5-YIk0AAAAJ&hl=en\" target=\"_blank\" rel=\"noopener\">Google Scholar profile</a> is listed here, with book chapters, preprints and articles; student theses are not included. Most entries link to their official page (DOI, publisher, proceedings PDF or repository record, labelled as such) in a new tab; a few older papers have no DOI or publisher page, so those link to the Scholar profile instead. The list was reconciled in December 2026 against the Google Scholar profile, ORCID, Crossref, OpenAlex, publisher sites and the Thapar faculty publication lists; duplicates, junk entries and papers by other authors were removed.')+
+ return '<div class="wrap">'+head('Publications','Publications','')+
  '<div class="stats" style="margin:28px 0 6px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">'+
  types.map(function(t){return '<div class="stat"><b>'+counts[t]+'</b><span>'+esc(t)+'</span></div>'}).join('')+'</div>'+
- '<p class="note">Counting honestly: '+PUBLICATIONS.length+' publications are listed above. Student theses supervised by Prof. Bhatia are <b>not</b> counted here — they are under <a href="#/students">Students</a>. If a paper is missing, or you hold an official link for one of the older entries, please <a href="#/contact">send it in</a>.</p>'+
  '<div class="filters"><input id="pub-q" type="search" placeholder="Search title, author, venue or DOI…" aria-label="Search publications by title, author, venue or DOI">'+
  '<select id="pub-year" aria-label="Filter by year"><option value="">All years</option>'+years.map(function(y){return '<option>'+y+'</option>'}).join('')+'</select>'+
  '<button type="button" class="chip active" data-type="" aria-pressed="true">All</button>'+
