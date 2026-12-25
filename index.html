@@ -492,7 +492,7 @@ header.site:has(nav.main.open) .bar{flex-wrap:wrap}
    headline can never disagree with its list. External figures
    (Udemy, YouTube, NVIDIA, funding) carry source and date here. */
 var STATS = {
-  booksFeatured:      {value:"9",        label:"Books",                     source:"2 Cambridge University Press + 7 additional books"},
+  booksFeatured:      {value:"6",        label:"Books",                     source:"2 Cambridge University Press + 4 additional books"},
   sciJournals:        {value:"43",       label:"SCI journal papers",        source:"Science Citation Indexed journals"},
   publicationsListed: {value:"",         label:"Publications with verified official links", source:"Official DOI / publisher / proceedings / repository link verified Dec 2026; 78 earlier works held until an official link is verified"},
   udemyLearners:      {value:"45,000+",  label:"Learners on Udemy",         source:"ORCID biography, accessed Dec 2026"},
@@ -849,7 +849,7 @@ var PROFILES = [
 
 /* Headline counts derived from the arrays above (never typed twice). */
 STATS.publicationsListed.value=String(PUBLICATIONS.length);
-/* Books headline is the total: 2 Cambridge University Press + 7 additional = 9. */
+/* Books headline is the total: 2 Cambridge University Press + 4 additional = 6. */
 STATS.thesesListed.value=String(STUDENTS.length);
 STATS.thesesListed.source="Current site student list ("+STUDENTS.filter(function(x){return x.degree!=='PhD'}).length+" Master's, "+STUDENTS.filter(function(x){return x.degree==='PhD'}).length+" PhD)";
 STATS.talksListed.value=String(TALKS.length)+'+';
@@ -904,7 +904,7 @@ home:function(){setMeta('Prof. Parteek Bhatia — AI Researcher, Educator & Auth
  '<p class="hp-role">AI Researcher · Computing Educator · Academic Leader · 25+ years of global academic experience across the United States, Israel and India</p></div><div class="hp-detail">'+
  '<div class="hp-bio">'+
  '<p><b>Dr. Parteek Kumar (Bhatia)</b> is an Associate Professor in the School of Electrical Engineering and Computer Science at Washington State University and a recognized leader in <b>Machine Learning, Explainable AI and AI for Social Good</b>. Across nearly three decades in India, Israel and the United States, he previously served as Professor and Associate Dean at Thapar Institute of Engineering &amp; Technology, Patiala, and held visiting positions at Whitman College (USA) and Tel Aviv University (Israel). His research spans machine learning, natural language processing, assistive computing, cybersecurity and computing education. He is Principal Investigator of the multi-institutional NSF PORTRAIT study, an NVIDIA Grant recipient who secured 32,000 A100 GPU-hours for multimodal AI and computing-education research, and a Gold-Tier NVIDIA DLI Campus Ambassador.</p>'+
- '<p>His work includes 100+ peer-reviewed publications — among them 43 SCI journal papers — with 4,000+ citations and an h-index of 30 (Google Scholar), and $500,000+ in research funding. He is the author of 9 books, including two Cambridge University Press titles, Machine Learning with Python and Data Mining and Data Warehousing. He has supervised 10 PhD scholars to completion, with 3 more in progress, mentored 46 graduate thesis students, and delivered 120+ invited talks across six countries.</p>'+
+ '<p>His work includes 100+ peer-reviewed publications — among them 43 SCI journal papers — with 4,000+ citations and an h-index of 30 (Google Scholar), and $500,000+ in research funding. He is the author of 6 books, including two Cambridge University Press titles, Machine Learning with Python and Data Mining and Data Warehousing. He has supervised 10 PhD scholars to completion, with 3 more in progress, mentored 46 graduate thesis students, and delivered 120+ invited talks across six countries.</p>'+
  '<p>Teaching and outreach run through everything he does: online courses reaching 45,000+ learners on Udemy, 600+ learners trained through 8 NVIDIA DLI workshops, and free learning for students and families through Learn and Feel Labs. His teaching promise is simple — <b>explain the idea first, then build it</b>.</p>'+
  '</div>'+
  '<div class="chips" aria-label="Research interests"><span>Explainable AI</span><span>Machine Learning</span><span>Generative AI &amp; LLMs</span><span>AI for Social Good</span><span>Cybersecurity</span><span>Computing Education</span></div>'+
@@ -925,7 +925,7 @@ home:function(){setMeta('Prof. Parteek Bhatia — AI Researcher, Educator & Auth
  '<section class="hp-stats" aria-label="Key statistics">'+
  '<div class="hp-stat"><b>'+STATS.publicationsTotal.value+'</b><span>Peer-reviewed publications</span><small>Including '+STATS.sciJournals.value+' SCI journal papers</small></div>'+
  '<div class="hp-stat"><b>'+STATS.citations.value+'</b><span>Citations</span><small>Google Scholar · h-index 30 · i10-index 63</small></div>'+
- '<div class="hp-stat"><b>'+STATS.booksFeatured.value+'</b><span>Books</span><small>2 with Cambridge University Press + 7 additional</small></div>'+
+ '<div class="hp-stat"><b>'+STATS.booksFeatured.value+'</b><span>Books</span><small>2 with Cambridge University Press + 4 additional</small></div>'+
  '<div class="hp-stat"><b>'+STATS.udemyLearners.value+'</b><span>Learners on Udemy</span><small>7 Udemy courses</small></div>'+
  '<div class="hp-stat"><b>'+STATS.talksListed.value+'</b><span>Talks &amp; workshops</span><small>Invited talks across six countries</small></div>'+
  '<div class="hp-stat"><b>$500,000+</b><span>Research funding secured</span><small>PI &amp; Co-PI, including PORTRAIT</small></div>'+
@@ -959,7 +959,7 @@ home:function(){setMeta('Prof. Parteek Bhatia — AI Researcher, Educator & Auth
  '</ul><p style="margin-top:14px"><a href="#/publications" style="font-weight:800">Browse all publications →</a></p></div>'+
  '</div></section>'+
  /* 5 — Books */
- '<section class="hp-sec">'+secHead('Books','Books students actually finish','9 books — 2 with Cambridge University Press and seven additional titles. Step-by-step textbooks that explain the concept simply, then implement it — adopted for undergraduate and postgraduate courses.','#/books','All '+STATS.booksFeatured.value+' books')+
+ '<section class="hp-sec">'+secHead('Books','Books students actually finish','6 books — 2 with Cambridge University Press and four additional titles. Step-by-step textbooks that explain the concept simply, then implement it — adopted for undergraduate and postgraduate courses.','#/books','All '+STATS.booksFeatured.value+' books')+
  '<div class="book-row">'+BOOKS.slice(0,3).map(function(b){return '<article><a href="#/books/'+b.slug+'"><img src="'+b.cover+'" alt="Official cover of '+esc(b.title)+'"></a><h3><a href="#/books/'+b.slug+'">'+esc(b.title)+'</a></h3><p>'+esc(b.publisher)+' · '+esc(b.year)+'</p><p style="margin-top:6px">'+esc(b.blurb)+'</p><p style="margin-top:8px"><a href="#/books/'+b.slug+'" style="font-weight:800;min-height:44px;display:inline-flex;align-items:center">About this book →</a></p></article>'}).join('')+'</div></section>'+
  /* 6 — Teaching & courses */
  '<section class="hp-sec">'+secHead('Teaching &amp; Courses','Learn with Prof. Bhatia','University teaching, 7 Udemy courses (45,000+ learners on Udemy), and free series for every home.','#/courses','All courses')+
@@ -1018,7 +1018,7 @@ about:function(){setMeta('About — Prof. Parteek Bhatia','Biography, education,
  '<div class="panel"><h2>Academic profiles</h2><ul>'+
  PROFILES.map(function(p){return '<li><a href="'+esc(p.href)+'" target="_blank" rel="noopener">'+esc(p.name)+'</a> — '+esc(p.note)+'</li>'}).join('')+
  '</ul><h3 style="margin-top:18px">Teaching reach — counted honestly</h3><ul>'+
- '<li>Books: 9 in total — 2 with Cambridge University Press + 7 additional books (2004–2016) — see the <a href="#/books">Books page</a></li>'+
+ '<li>Books: 6 in total — 2 with Cambridge University Press + 4 additional books — see the <a href="#/books">Books page</a></li>'+
  '<li>Online courses: 7 courses, '+STATS.moocLearners.value+' learners, 4.4/5 average; ORCID biography — '+STATS.udemyLearners.value+' learners on Udemy. Both figures are shown with their sources rather than merged</li>'+
  '<li>Mentorship: 10 PhD scholars completed, 3 ongoing, 46 graduate theses; '+STATS.thesesListed.value+' theses are listed by name on the <a href="#/students">Students page</a></li>'+
  '<li>YouTube: '+STATS.youtubeSubscribers.value+' subscribers ('+STATS.youtubeSubscribers.source+')</li></ul></div></div>'+
@@ -1053,8 +1053,8 @@ teaching:function(){setMeta('Teaching — Prof. Parteek Bhatia','Teaching portfo
  '<div class="note">Students: meetings are by appointment — please write by email, and use your course page for course materials and announcements. Free companion material is on the <a href="#/courses">Courses page</a> and the <a href="https://www.youtube.com/playlist?list=PLVCEF4zOWjkiVNNiNuSlWTpO_CEdJHGxW" target="_blank" rel="noopener">Machine Learning with Python playlist</a>.</div></div>'},
 
 books:function(){var total=STATS.booksFeatured.value;
- setMeta('Books — Prof. Parteek Bhatia','9 books by Prof. Parteek Bhatia — 2 with Cambridge University Press (Machine Learning with Python and Data Mining and Data Warehousing) plus seven additional books, including Simplified Approach to DBMS, PL/SQL for Beginners and NoSQL in a Day.','books');
- return '<div class="wrap">'+head('Books','Books',total+' books in total — 2 with Cambridge University Press plus seven additional books (2004–2016). Featured titles are shown below with their official covers, followed by earlier titles. Official titles exactly as printed on their covers, with publisher, year, format and ISBN/ASIN for each book; any field that could not be verified is marked “not recorded” rather than guessed.')+
+ setMeta('Books — Prof. Parteek Bhatia','6 books by Prof. Parteek Bhatia — 2 with Cambridge University Press (Machine Learning with Python and Data Mining and Data Warehousing) plus four additional books, including Simplified Approach to DBMS, PL/SQL for Beginners and NoSQL in a Day.','books');
+ return '<div class="wrap">'+head('Books','Books',total+' books in total — 2 with Cambridge University Press plus four additional books. Featured titles are shown below with their official covers, followed by earlier titles. Official titles exactly as printed on their covers, with publisher, year, format and ISBN/ASIN for each book; any field that could not be verified is marked “not recorded” rather than guessed.')+
  '<div class="cards" style="margin-top:28px">'+BOOKS.map(bookCard).join('')+'</div>'+
  '<div class="panel" style="margin-top:28px"><h2>For faculty</h2><p style="color:var(--muted)">Adopting <i>Machine Learning with Python</i> or <i>Data Mining and Data Warehousing</i> for your course? Lecture slides and lab material are available on request — <a href="#/contact">write to Prof. Bhatia</a>.</p></div>'+
  '<section class="block"><div class="sec-head"><h2>Earlier books</h2></div>'+
