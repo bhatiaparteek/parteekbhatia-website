@@ -503,7 +503,7 @@ var STATS = {
   nvidiaGrant:        {value:"32,000",   label:"NVIDIA A100 GPU-hours secured", source:"NVIDIA Academic Grant"},
   youtubeSubscribers: {value:"30,000+",  label:"YouTube subscribers",       source:"Learn and Feel Labs channel, 23 Dec 2026"},
   nvidiaTrainees:     {value:"600+",      label:"Learners trained in NVIDIA DLI workshops", source:"8 workshops, ~450 certificates"},
-  researchFunding:    {value:"$500,000+",label:"Research funding secured", source:"PI and Co-PI, including PORTRAIT ($254,022)"},
+  researchFunding:    {value:"$500,000+",label:"Research funding secured", source:"PI and Co-PI, including PORTRAIT"},
   thesesListed:       {value:"",         label:"Student theses listed",     source:""},
   talksListed:        {value:"",         label:"Talks, workshops & guest lectures listed", source:""}
 };
@@ -806,7 +806,7 @@ var AWARDS = [
  "Guest Editor, Entropy (MDPI); reviewer for IEEE, ACM and Springer journals and conferences"
 ];
 var INITIATIVES = [
- {tag:"NSF · Principal Investigator",title:"PORTRAIT — NSF-funded project ($254,022)",text:"Documenting and Assessing Individual Contributions to Team Software Projects: a multi-institutional study using student portfolios and ABET-aligned rubrics to assess individual contributions to undergraduate software team projects."},
+ {tag:"NSF · Principal Investigator",title:"PORTRAIT — NSF-funded project",text:"Documenting and Assessing Individual Contributions to Team Software Projects: a multi-institutional study using student portfolios and ABET-aligned rubrics to assess individual contributions to undergraduate software team projects."},
  {tag:"NVIDIA · Gold Tier",title:"Gold-Tier NVIDIA DLI Campus Ambassador",text:"Certified Instructor who has trained 600+ learners in eight NVIDIA Deep Learning Institute workshops — including Whitman College, WSU, IIT Ropar, SIBM Hyderabad and Thapar, with approximately 450 earning certificates. Separately secured an NVIDIA Academic Grant of 32,000 A100 GPU-hours (plus six months of DGX Cloud access) for multimodal AI and computing-education research.",href:"https://news.wsu.edu/announcements/wsu-eecs-faculty-parteek-kumar-recognized-by-nvidia-dli-as-gold%E2%80%91tier-campus-ambassador/",hrefText:"Read the announcement"},
  {tag:"Curriculum leadership",title:"BS in Artificial Intelligence proposal lead",text:"Led preparation and submission of a proposed 120-credit BS in Artificial Intelligence — curriculum architecture, course sequencing, prerequisites, learning outcomes, assessment mapping and catalog materials (submitted September 2026). Also developing AI 401: Multimodal AI and Foundation Models."},
  {tag:"GenAI in teaching",title:"Multimodal GenAI Teaching Assistant",text:"An LMS-integrated system using retrieval from instructor-approved materials to support text, image and audio questions, evaluated for accuracy, grounding, citation quality, relevance and latency."},
@@ -928,7 +928,7 @@ home:function(){setMeta('Prof. Parteek Bhatia — AI Researcher, Educator & Auth
  '<div class="hp-stat"><b>'+STATS.booksFeatured.value+'</b><span>Books</span><small>2 with Cambridge University Press + 7 additional</small></div>'+
  '<div class="hp-stat"><b>'+STATS.udemyLearners.value+'</b><span>Learners on Udemy</span><small>7 Udemy courses</small></div>'+
  '<div class="hp-stat"><b>'+STATS.talksListed.value+'</b><span>Talks &amp; workshops</span><small>Invited talks across six countries</small></div>'+
- '<div class="hp-stat"><b>$500,000+</b><span>Research funding secured</span><small>PI &amp; Co-PI, including PORTRAIT ($254,022)</small></div>'+
+ '<div class="hp-stat"><b>$500,000+</b><span>Research funding secured</span><small>PI &amp; Co-PI, including PORTRAIT</small></div>'+
  '</section>'+
  /* 3 — Recognition & leadership: NVIDIA first */
  '<section class="hp-sec">'+secHead('Recognition &amp; Leadership','Honours that shape the work','','#/about','Full biography &amp; awards')+
@@ -941,7 +941,7 @@ home:function(){setMeta('Prof. Parteek Bhatia — AI Researcher, Educator & Auth
  '<a href="https://news.wsu.edu/announcements/wsu-eecs-faculty-parteek-kumar-recognized-by-nvidia-dli-as-gold%E2%80%91tier-campus-ambassador/" target="_blank" rel="noopener">Read the NVIDIA announcement →</a>'+
  '<p class="hp-honours"><b>Also honoured:</b> Young Faculty Research Fellowship (MeitY, Government of India) · Gold Medals at the Universal Networking Language Olympiads II, III and IV (UNDL Foundation, Geneva) · Guest Editor, <i>Entropy</i> (MDPI)</p></article>'+
  '<div class="hp-stack">'+
- '<article class="panel"><span class="tag">NSF · Principal Investigator</span><h3 style="margin-top:10px">PORTRAIT — NSF-funded project ($254,022)</h3>'+
+ '<article class="panel"><span class="tag">NSF · Principal Investigator</span><h3 style="margin-top:10px">PORTRAIT — NSF-funded project</h3>'+
  '<p>Documenting and assessing individual contributions to team software projects: a multi-institutional study using student portfolios and ABET-aligned rubrics.</p>'+
  '<a class="more" href="#/research">Research &amp; projects →</a></article>'+
  '<article class="panel"><span class="tag">Curriculum Leadership</span><h3 style="margin-top:10px">Building programmes, not just courses</h3>'+
@@ -1096,7 +1096,7 @@ publications:function(){setMeta('Publications — Prof. Parteek Bhatia','Publica
  '<p class="small" id="pub-count" style="margin-bottom:14px" aria-live="polite"></p><div id="pub-list"></div>'+
 '</div>'},
 research:function(){setMeta('Research — Prof. Parteek Bhatia','Research of Prof. Parteek Bhatia: explainable and responsible AI, GenAI, NLP, assistive computing, precision agriculture and cybersecurity. NSF PORTRAIT PI, NVIDIA Academic Grant, funded projects and workshops.','research');
- return '<div class="wrap">'+head('Research','Research &amp; current initiatives','100+ peer-reviewed publications including 43 SCI journal papers, 4,140 citations, h-index 30 and i10-index 63 (Google Scholar), with $500,000+ in research funding secured as PI and Co-PI, including PORTRAIT ($254,022). The through-line: AI that explains itself, serves people, and can be taught.')+
+ return '<div class="wrap">'+head('Research','Research &amp; current initiatives','100+ peer-reviewed publications including 43 SCI journal papers, 4,140 citations, h-index 30 and i10-index 63 (Google Scholar), with $500,000+ in research funding secured as PI and Co-PI, including PORTRAIT. The through-line: AI that explains itself, serves people, and can be taught.')+
  '<div class="chips dark" style="margin-top:20px">'+RESEARCH_AREAS.map(function(a){return '<span>'+esc(a)+'</span>'}).join('')+'</div>'+
  '<section class="block"><div class="sec-head"><h2>Current initiatives</h2></div>'+
  '<div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">'+INITIATIVES.map(function(x){return '<article class="card"><span class="tag">'+esc(x.tag)+'</span><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p>'+(x.href?'<a class="more" href="'+esc(x.href)+'" target="_blank" rel="noopener">'+esc(x.hrefText)+' ↗</a>':'')+'</article>'}).join('')+'</div>'+
@@ -1108,7 +1108,7 @@ research:function(){setMeta('Research — Prof. Parteek Bhatia','Research of Pro
      .filter(function(r){return r[1]}).map(function(r){return '<dt>'+r[0]+'</dt><dd>'+esc(r[1])+'</dd>'}).join('');
    return '<article class="card"><span class="tag">Research project</span><h3>'+esc(p.title)+'</h3>'+
    '<p>'+esc(p.description)+'</p>'+(rows?'<dl class="meta-grid">'+rows+'</dl>':'')+'</article>'}).join('')+'</div>'+
- '<p class="note">Project fields are shown exactly as listed on the previous site; where an amount, duration or scheme was not published there, the field is omitted rather than guessed. The NSF PORTRAIT project ($254,022) and NVIDIA Academic Grant are shown above.</p></section>'+
+ '<p class="note">Project fields are shown exactly as listed on the previous site; where an amount, duration or scheme was not published there, the field is omitted rather than guessed. The NSF PORTRAIT project and NVIDIA Academic Grant are shown above.</p></section>'+
  '<section class="block"><div class="sec-head"><h2>Workshops attended</h2></div>'+
  WORKSHOPS.map(function(w){return '<div class="panel" style="margin-bottom:14px"><h3>'+esc(w.year)+'</h3><ul>'+w.events.map(function(e){return '<li>'+esc(e)+'</li>'}).join('')+'</ul></div>'}).join('')+
  '<p class="note">Workshops as listed on the previous site ('+WORKSHOPS.reduce(function(a,w){return a+w.events.length},0)+' events). Workshops delivered — including the eight NVIDIA DLI workshops for 600+ learners — are on the <a href="#/talks">Talks page</a>.</p></section></div>'},
